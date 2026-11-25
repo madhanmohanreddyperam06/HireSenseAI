@@ -1,25 +1,25 @@
-# 🤖 HireSense AI - AI-Powered Resume Intelligence & Ranking System
+# HireSense AI
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
-![Streamlit](https://img.shields.io/badge/Streamlit-1.29%2B-red)
-![BERT](https://img.shields.io/badge/BERT-Transformers-green)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-1.3%2B-orange)
-![Plotly](https://img.shields.io/badge/Plotly-5.17%2B-yellow)
-![License](https://img.shields.io/badge/License-MIT-purple)
+![Streamlit](https://img.shields.io/badge/Streamlit-1.29%2B-FF4B4B?style=flat-square&logo=streamlit)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python)
+![BERT](https://img.shields.io/badge/BERT-Transformers-FFD21E?style=flat-square&logo=huggingface)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-1.3%2B-F7931E?style=flat-square&logo=scikitlearn)
+![Plotly](https://img.shields.io/badge/Plotly-5.17%2B-3F4F75?style=flat-square&logo=plotly)
+![License](https://img.shields.io/badge/License-MIT-8A2BE2?style=flat-square&logo=opensourceinitiative)
 
 An intelligent recruitment automation tool that ranks resumes against job descriptions using BERT embeddings, skill ontology mapping, bias detection, and explainable AI.
 
-## 🎯 Features
+## Features
 
-- **🤖 BERT-based Semantic Analysis**: Uses `all-MiniLM-L6-v2` model for accurate text similarity
-- **🧠 Skill Ontology Mapping**: Comprehensive skill categorization with 10+ categories
-- **⚖️ Bias Detection**: Identifies potential bias in resumes and job descriptions
-- **🔍 Explainable AI**: Detailed explanations for ranking decisions
-- **📊 Interactive Visualizations**: Rich charts and graphs with Plotly
-- **🔄 Multi-candidate Comparison**: Side-by-side candidate analysis
-- **📱 Modern UI**: Clean, responsive Streamlit interface
+- **BERT-based Semantic Analysis**: Uses `all-MiniLM-L6-v2` model for accurate text similarity
+- **Skill Ontology Mapping**: Comprehensive skill categorization with 10+ categories
+- **Bias Detection**: Identifies potential bias in resumes and job descriptions
+- **Explainable AI**: Detailed explanations for ranking decisions
+- **Interactive Visualizations**: Rich charts and graphs with Plotly
+- **Multi-candidate Comparison**: Side-by-side candidate analysis
+- **Modern UI**: Clean, responsive Streamlit interface
 
-## 🏗️ System Architecture
+## System Architecture
 
 ```text
 ┌─────────────────┐    ┌──────────────────┐    ┌─────────────────┐
@@ -38,7 +38,7 @@ An intelligent recruitment automation tool that ranks resumes against job descri
 └─────────────────┘    └──────────────────┘    └─────────────────┘
 ```
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 ### Backend
 
@@ -57,7 +57,7 @@ An intelligent recruitment automation tool that ranks resumes against job descri
 - **Streamlit**: Web application framework
 - **Plotly**: Interactive visualizations
 
-## 📦 Installation
+## Installation
 
 1. **Clone the repository**
 
@@ -85,7 +85,7 @@ pip install -r requirements.txt
 python -m spacy download en_core_web_sm
 ```
 
-## 🚀 Usage
+## Usage
 
 ### Running the Application
 
@@ -108,7 +108,7 @@ The application will open in your browser at `http://localhost:8501`
 - **PDF**: `.pdf` files
 - **Microsoft Word**: `.docx` files
 
-## 📊 Scoring Formula
+## Scoring Formula
 
 The system uses a weighted scoring model:
 
@@ -126,7 +126,7 @@ Final Score = (0.6 × Semantic Similarity)
 3. **Experience Score (10%)**: Alignment with experience requirements
 4. **Education Relevance (5%)**: Match with education requirements
 
-## 🧠 Skill Ontology
+## Skill Ontology
 
 The system includes 10 skill categories:
 
@@ -141,7 +141,7 @@ The system includes 10 skill categories:
 - **Project Management**: Agile, Scrum, JIRA, Confluence
 - **Soft Skills**: Communication, leadership, teamwork
 
-## ⚖️ Bias Detection
+## Bias Detection
 
 The system detects and flags:
 
@@ -163,7 +163,7 @@ The system detects and flags:
 - **For Resumes**: Remove personal information, focus on professional qualifications
 - **For Job Descriptions**: Use inclusive language, avoid discriminatory requirements
 
-## 📈 Visualizations
+## Visualizations
 
 ### Available Charts
 
@@ -175,7 +175,7 @@ The system detects and flags:
 - **Candidate Comparison**: Side-by-side comparison charts
 - **Experience Distribution**: Histogram of candidate experience
 
-## 🔍 Explainable AI
+## Explainable AI
 
 The system provides comprehensive explanations for every ranking decision using multiple AI explainability techniques:
 
@@ -250,7 +250,7 @@ The system provides comprehensive explanations for every ranking decision using 
 - **Visual Aids**: Charts and graphs for better understanding
 - **Multi-level Detail**: Summary to detailed explanations
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 AI Powered Resume Ranking Tool/
@@ -272,7 +272,7 @@ AI Powered Resume Ranking Tool/
 └── tests/                         # Test files (optional)
 ```
 
-## ⚙️ Configuration
+## Configuration
 
 ### Scoring Weights
 
@@ -295,7 +295,7 @@ Customize `data/skill_ontology.json` to:
 - Modify existing skills
 - Update category weights
 
-## 🧪 Testing
+## Testing
 
 ### Example Usage
 
@@ -315,7 +315,7 @@ resume_text = text_extractor.extract_text_from_file(file_content, filename)
 candidate = scoring_engine.analyze_resume(resume_text, filename, job_analysis)
 ```
 
-## 🚀 Production Considerations
+## Production Considerations
 
 ### Performance Optimization
 
@@ -335,7 +335,7 @@ candidate = scoring_engine.analyze_resume(resume_text, filename, job_analysis)
 - **Component-based**: Independent modules for maintenance
 - **Configuration-driven**: Weights and ontology easily updated
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repository
 2. Create a feature branch
@@ -343,11 +343,11 @@ candidate = scoring_engine.analyze_resume(resume_text, filename, job_analysis)
 4. Add tests if applicable
 5. Submit a pull request
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## 🆘 Troubleshooting
+## Troubleshooting
 
 ### Common Issues
 
@@ -384,7 +384,7 @@ python -m spacy download en_core_web_sm
 - Use SSD for better I/O performance
 - Ensure sufficient RAM (8GB+ recommended)
 
-## 📞 Support
+## Support
 
 For issues and questions:
 
@@ -392,14 +392,14 @@ For issues and questions:
 2. Review the code documentation
 3. Create an issue in the repository
 
-## 📞 Contact
+## Contact
 
 ### Madhan Mohan Reddy
 
-- 📧 **Email**: [madhanmohanreddyperam06@gmail.com](mailto:madhanmohanreddyperam06@gmail.com)
-- 📱 **Mobile**: +91 9110395993
-- 💼 **LinkedIn**: [Add your LinkedIn profile URL]
-- 🐙 **GitHub**: [Add your GitHub profile URL]
+- **Email**: [madhanmohanreddyperam06@gmail.com](mailto:madhanmohanreddyperam06@gmail.com)
+- **Mobile**: +91 9110395993
+- **LinkedIn**: [Add your LinkedIn profile URL]
+- **GitHub**: [Add your GitHub profile URL]
 
 ---
 
